@@ -1,1 +1,1 @@
-<https://github.com/slobo80/BTF2015/wiki/Home/_edit>Edison Settings
+[Edison Settings]<https://github.com/slobo80/BTF2015/wiki/Edison-Settings>
