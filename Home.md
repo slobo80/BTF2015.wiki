@@ -1,1 +1,1 @@
-Welcome to the BTF2015 wiki!
+<https://github.com/slobo80/BTF2015/wiki/Home/_edit>Edison Settings
